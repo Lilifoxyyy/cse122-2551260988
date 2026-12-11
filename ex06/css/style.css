@@ -63,7 +63,7 @@ tbody tr:nth-child(odd)
 {
     background-color: #FFFFFF;
 }
-tobdy tr:nth-child(even)
+tbody tr:nth-child(even)
 {
     background-color: #FDF8EF;
 }
