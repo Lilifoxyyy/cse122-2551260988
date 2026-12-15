@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #eef3f8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 12px;
+}
+
+.the-cv {
+    width: 860px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    padding: 36px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.ho-ten {
+    font-size: 21px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.chuc-danh {
+    font-size: 13px;
+    color: #dbeafe;
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.lien-he {
+    width: 100%;
+    list-style: none;
+    list-style-type: none;
+    padding-left: 0;
+    text-align: left;
+}
+
+.lien-he li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.lien-he .icon {
+    width: 16px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.lien-he a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.lien-he a:hover {
+    text-decoration: underline;
+}
+
+.cot-phai {
+    background-color: #ffffff;
+    padding: 32px 36px;
+}
+
+.muc-cv {
+    margin-bottom: 22px;
+}
+
+.muc-cv:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 17px;
+    font-weight: bold;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e3ebf5;
+    margin-bottom: 12px;
+}
+
+.danh-sach-chip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    background-color: #e8f1fc;
+    color: #1565C0;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 4px 14px;
+    border-radius: 999px;
+}
+
+.lien-ket-ngoai a {
+    color: #1565C0;
+    text-decoration: underline;
+}
+
+.lien-ket-ngoai a:hover {
+    color: #0d3f7a;
+}
+
+@media (max-width: 680px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+}
