@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #eef3f8;
+    padding: 20px 0;
+}
+
+.container {
+    width: 960px;
+    max-width: 95%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.site-header {
+    padding: 18px 20px;
+    border-bottom: 2px solid #1668C1;
+}
+
+.site-header h1 {
+    color: #1668C1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.layout-wrapper {
+    display: flex;
+    align-items: stretch;
+}
+
+.sidebar-nav {
+    width: 210px;
+    flex-shrink: 0;
+    background-color: #f4f8fc;
+    border-right: 1px solid #dce4ec;
+    padding: 15px;
+}
+
+.nav-title {
+    font-size: 11px;
+    font-weight: bold;
+    color: #777777;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.sidebar-nav ul {
+    list-style-type: none;
+    list-style: none;
+}
+
+.sidebar-nav li {
+    margin-bottom: 8px;
+}
+
+.sidebar-nav a {
+    text-decoration: none;
+    color: #1668C1;
+    font-weight: bold;
+    font-size: 13px;
+    display: block;
+    padding: 3px 0;
+}
+
+.sidebar-nav a:hover {
+    text-decoration: underline;
+    color: #0d47a1;
+}
+
+.main-content {
+    flex: 1;
+    padding: 15px 20px;
+}
+
+.category-section {
+    margin-bottom: 22px;
+}
+
+.category-title {
+    background-color: #1668C1;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+
+.article-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #d8e0e8;
+}
+
+.article-text {
+    flex: 1;
+}
+
+.article-text h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.article-text h3 a {
+    color: #1668C1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.article-text h3 a:hover {
+    text-decoration: underline;
+}
+
+.article-text p {
+    color: #333333;
+    text-align: justify;
+}
+
+.article-item img {
+    width: 140px;
+    height: auto;
+    flex-shrink: 0;
+    border: 1px solid #e0e0e0;
+    padding: 2px;
+    background-color: #fff;
+}
+
+.back-to-top {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.back-to-top a {
+    font-size: 12px;
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.back-to-top a:hover {
+    text-decoration: underline;
+}
