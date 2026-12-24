@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiệu ứng ảnh CSS3 Filter &amp; Transform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main class="trang">
+        <input type="radio" name="hieu-ung" id="ef-gray" class="chon-ef" checked>
+        <input type="radio" name="hieu-ung" id="ef-xray" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-invert" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-fliph" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-flipv" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-glow" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-shadow" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-bold-shadow" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-drop-shadow" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-blur" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-wave" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-mask" class="chon-ef">
+        <input type="radio" name="hieu-ung" id="ef-alpha" class="chon-ef">
+
+        <section class="khung-anh" aria-label="Khung hiển thị ảnh hiệu ứng">
+            <figure class="hinh-minh-hoa">
+                <img id="anh-hieu-ung" src="images/hoahong.gif" alt="Hoa hồng">
+                <figcaption class="chu-anh-kim">Special For You</figcaption>
+            </figure>
+        </section>
+
+        <nav class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+            <label for="ef-gray">Gray</label>
+            <label for="ef-xray">Xray</label>
+            <label for="ef-invert">Invert</label>
+            <label for="ef-fliph">FlipH</label>
+            <label for="ef-flipv">FlipV</label>
+            <label for="ef-glow">Glow</label>
+            <label for="ef-shadow">Shadow</label>
+            <label for="ef-bold-shadow">Bold Shadow</label>
+            <label for="ef-drop-shadow">DropShadow</label>
+            <label for="ef-blur">Blur</label>
+            <label for="ef-wave">Wave</label>
+            <label for="ef-mask">Mask</label>
+            <label for="ef-alpha">Alpha</label>
+        </nav>
+    </main>
+
+    <svg width="0" height="0" style="position: absolute;" aria-hidden="true">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.02 0.08" numOctaves="2" result="turbulence" />
+                <feDisplacementMap in2="turbulence" in="SourceGraphic" scale="10" xChannelSelector="R"
+                    yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+</body>
+
+</html>
