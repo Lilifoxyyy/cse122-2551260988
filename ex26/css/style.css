@@ -1,0 +1,16 @@
+.club-card {
+    max-width: 720px;
+}
+
+fieldset.form-group {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+fieldset.form-group > legend {
+    font-size: inherit;
+    float: none;
+    width: auto;
+}
