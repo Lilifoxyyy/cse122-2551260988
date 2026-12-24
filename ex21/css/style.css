@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.5;
+}
+
+.khung-4-vung {
+    display: grid;
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   qc";
+    min-height: 100vh;
+}
+
+.banner {
+    grid-area: banner;
+    background-color: #C62828;
+    background-image: url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.banner .logo {
+    max-height: 48px;
+    width: auto;
+    display: block;
+}
+
+.banner h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu-doc {
+    grid-area: menu;
+    background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+    padding: 12px 0;
+}
+
+.menu-doc a {
+    display: block;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    transition: background-color 0.2s ease;
+}
+
+.menu-doc a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+main {
+    grid-area: main;
+    background-color: #FFFFFF;
+    padding: 24px 28px;
+}
+
+main h2 {
+    color: #C62828;
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.hop-vang {
+    background-color: #FFE082;
+    border-radius: 6px;
+    padding: 10px 18px;
+    margin-bottom: 18px;
+}
+
+.hop-vang ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding-left: 18px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.khung-nd {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    min-height: 120px;
+}
+
+.khung-nd .noi-dung-giua {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 15px;
+}
+
+.quang-cao {
+    grid-area: qc;
+    background-color: #FFFFFF;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.quang-cao img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+    .khung-4-vung {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .quang-cao {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .quang-cao img {
+        max-width: 48%;
+    }
+}
